@@ -1,0 +1,104 @@
+* , *::after , *::before{
+  box-sizing: border-box;
+
+}
+
+body{
+  font-family: "Nunito", sans-serif;
+}
+
+
+.page {
+  margin: 0;
+  padding: 40px 0; 
+  background-color: #24353F;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; 
+  min-height: 100vh;
+}
+
+.box {
+  background-color: #24353F;
+  padding: 50px;
+  border: 1px solid #24353F;
+  box-shadow: 0 0 100px #00000080;
+  width: 800px;
+  text-align: center;
+  margin-top: 0;
+}
+
+h2 {
+  color: #17A2B8;
+  margin-bottom: 20px;
+  font-weight: 500;
+  font-size: 40px
+;
+}
+
+input {
+  width: 100%;
+  height: 60%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #CED4DA;
+  border-radius: 5px;
+  background-color: transparent;
+  color: white;
+}
+
+input:focus {
+  outline: none;
+  border-color: #00bcd4;
+}
+
+
+input::placeholder {
+  color: #CED4DA;
+  opacity: 1; 
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background-color: transparent;
+  border: 1px solid #00bcd4;
+  color: #00bcd4;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #00bcd4;
+  color: white;
+}
+
+.link {
+  margin-top: 15px;
+  color: white;
+}
+
+.link a {
+  color: white;
+  text-decoration: none ;
+}
+
+.link a:hover{
+text-decoration: underline ;
+  transition: 0.3s;
+
+
+}
+
+
+.message {
+  font-size: 16px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.signup{
+  display: none;
+}
